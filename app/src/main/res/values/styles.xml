@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CleanLandingTitle">
+        <item name="android:fontFamily">@font/montserrat-bold</item>
+        <item name="android:textColor">@color/clean_white</item>
+        <item name="android:textSize">36sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <style name="CleanLandingSlogan">
+        <item name="android:textColor">@color/clean_cream</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <style name="CleanLoginInput">
+        <item name="android:background">@color/clean_white</item>
+        <item name="android:textColor">@color/clean_primary_dark</item>
+        <item name="android:textColorHint">#66182418</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="CleanLoginButton">
+        <item name="android:backgroundTint">@color/clean_accent</item>
+        <item name="android:textColor">@color/clean_primary_dark</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>

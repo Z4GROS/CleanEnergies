@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <style name="Theme.Clean.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/clean_primary</item>
+        <item name="colorPrimaryDark">@color/clean_primary_dark</item>
+        <item name="colorSecondary">@color/clean_secondary</item>
+        <item name="android:statusBarColor">@color/clean_primary_dark</item>
+    </style>
 
-    <style name="Theme.CleanEnergies" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.Clean.WithActionBar" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/clean_primary</item>
+        <item name="colorPrimaryDark">@color/clean_primary_dark</item>
+        <item name="colorSecondary">@color/clean_secondary</item>
+        <item name="android:statusBarColor">@color/clean_primary_dark</item>
+    </style>
 </resources>
